@@ -12,7 +12,6 @@
 
 ## 在线体验
 
-https://muse.ai/s/3d-sheng-dan-shu-jian-ji-ban-xrl6xe5edxkxxxwv/CZ9fPAWqPD7cPlHppO7xKBtKKAOBfyOR1IelJCzUDLI
 
 ## 功能
 
